@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+  <title> For You ❤️</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #f7b538, #780116);
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      color: white;
+    }
+
+    .container {
+      max-width: 800px;
+      padding: 20px;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 6vw, 60px);
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: clamp(16px, 3vw, 22px);
+      margin-bottom: 30px;
+    }
+
+    img {
+      width: clamp(150px, 40vw, 300px);
+      border-radius: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Mobile optimization */
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Hey Bonito 😘</h1>
+
+    <!-- CHANGE IMAGE -->
+    <img src="sample2.png" alt="Special Memory">
+
+    <!-- CHANGE MESSAGE -->
+    <p>
+      Letters start with ABC, numbers start with 123,
+      music starts with Do Re Mi, can love start
+       with you and me? 😘😘😍
+    </p>
+  </div>
+
+</body>
+</html>
